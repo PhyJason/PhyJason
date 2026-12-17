@@ -6,22 +6,7 @@ I build Windows applications and browser extensions for launching development to
 
 [中文](./README.md) · **English**
 
-[In Development](#in-development) · [Desktop software](#desktop-software) · [Browser extensions](#browser-extensions) · [GitHub Profile ↗](https://github.com/PhyJason)
-
-## In Development
-
-### 01　Local AI Agent & Computer Use Workflow
-
-This project explores how enterprises can automate tasks across applications on their own infrastructure. It combines local inference through Ollama with computer use capabilities and draws on OpenAI Skydive’s interaction model.
-
-- **Local AI Inference** — Run language and vision-language models locally.
-- **Computer Use** — Interpret screens, locate interface elements and control desktop applications.
-- **Skydive-inspired Interaction** — Guide tasks in real time using natural language and take control when needed.
-- **MCP Integration** — Connect tools and services across applications through a common protocol.
-- **Workflow Orchestration** — Coordinate multi-step tasks, conditional branches and error recovery.
-- **Enterprise Deployment** — Deploy on internal networks, keep data local and audit actions.
-
-### 02　AI Full-Stack Development Workflow *(To be continued…)*
+[Desktop software](#desktop-software) · [Browser extensions](#browser-extensions) · [In Development](#in-development) · [GitHub Profile ↗](https://github.com/PhyJason)
 
 ## Desktop software
 
@@ -52,3 +37,18 @@ A Manifest V3 assistant for Chrome and Edge that adapts the tool discovery and i
 In the sample catalog, running `search_catalog` with `Bridge` returned one match, `WebMCP Bridge Kit`.
 
 [Source](https://github.com/PhyJason/look-for-me-) · [Query example](https://github.com/PhyJason/look-for-me-/blob/main/demo/webmcp-demo.html) · [Download v1.2.0](https://github.com/PhyJason/look-for-me-/releases/tag/v1.2.0)
+
+## In Development
+
+### 01　Local AI Agent & Computer Use Workflow
+
+This project explores how enterprises can automate tasks across applications on their own infrastructure. It combines local inference through Ollama with computer use capabilities and draws on OpenAI Skydive’s interaction model.
+
+- **Local AI Inference** — Run language and vision-language models locally.
+- **Computer Use** — Interpret screens, locate interface elements and control desktop applications.
+- **Skydive-inspired Interaction** — Guide tasks in real time using natural language and take control when needed.
+- **MCP Integration** — Connect tools and services across applications through a common protocol.
+- **Workflow Orchestration** — Coordinate multi-step tasks, conditional branches and error recovery.
+- **Enterprise Deployment** — Deploy on internal networks, keep data local and audit actions.
+
+### 02　AI Full-Stack Development Workflow *(To be continued…)*
