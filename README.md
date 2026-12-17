@@ -6,7 +6,24 @@
 
 **中文** · [English](./README.en.md)
 
-[桌面软件](#桌面软件) · [浏览器扩展](#浏览器扩展)
+[在研项目](#in-development--在研项目) · [桌面软件](#桌面软件) · [浏览器扩展](#浏览器扩展)
+
+## In Development · 在研项目
+
+### 01　Local AI Agent & Computer Use Workflow
+
+**本地智能体与计算机自动化工作流**
+
+基于 Ollama 本地模型推理，参考 OpenAI Skydive 的交互模式，结合 Computer Use 技术，探索面向企业私有化部署的跨应用智能自动化工作流。
+
+- **Local AI Inference** — 本地大语言模型与多模态视觉模型部署
+- **Computer Use** — 屏幕理解、视觉定位与桌面应用控制
+- **Skydive-inspired Interaction** — 自然语言驱动的实时操作与人工接管
+- **MCP Integration** — 标准化工具调用与跨应用服务集成
+- **Workflow Orchestration** — 多步骤任务编排、条件分支与异常恢复
+- **Enterprise Deployment** — 企业内网部署、数据本地化与操作审计
+
+### 02　AI Full-Stack Development Workflow *(To be continued…)*
 
 ## 桌面软件
 
